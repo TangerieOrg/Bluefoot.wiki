@@ -1,4 +1,4 @@
-# Noodle Language Descriptor
+# Noodle Syntax
 
 ## Overview
 
