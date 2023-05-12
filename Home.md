@@ -1,1 +1,4 @@
-Welcome to the Bluefoot wiki!
+# Bluefoot
+
+## Noodle
+- [Syntax](Noodle/Syntax)
