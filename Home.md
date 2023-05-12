@@ -1,4 +1,4 @@
 # Bluefoot
 
 ## Noodle
-- [Syntax](NoodleSyntax)
+- [Syntax](Noodle-Syntax.md)
